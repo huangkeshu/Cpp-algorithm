@@ -1,5 +1,5 @@
 #include<bits/stdc++.h>
-using namnamesp std;
+using namespace std;
 int main()
     {
     int n,k;
