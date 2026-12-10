@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="P1000 超级玛丽游戏/P1000 超级玛丽游戏.vcxproj" />
+</Solution>

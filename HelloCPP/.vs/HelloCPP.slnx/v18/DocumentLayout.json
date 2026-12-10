@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{637949DD-DD60-4840-B65F-77DDC971596B}|HelloCPP\\HelloCPP.vcxproj|F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\hellocpp2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{637949DD-DD60-4840-B65F-77DDC971596B}|HelloCPP\\HelloCPP.vcxproj|solutionrelative:HelloCPP\\hellocpp2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{637949DD-DD60-4840-B65F-77DDC971596B}|HelloCPP\\HelloCPP.vcxproj|F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\HelloCPP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{637949DD-DD60-4840-B65F-77DDC971596B}|HelloCPP\\HelloCPP.vcxproj|solutionrelative:HelloCPP\\HelloCPP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{637949DD-DD60-4840-B65F-77DDC971596B}|HelloCPP\\HelloCPP.vcxproj|F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\hellocpp1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{637949DD-DD60-4840-B65F-77DDC971596B}|HelloCPP\\HelloCPP.vcxproj|solutionrelative:HelloCPP\\hellocpp1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "hellocpp2.cpp",
+              "DocumentMoniker": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\hellocpp2.cpp",
+              "RelativeDocumentMoniker": "HelloCPP\\hellocpp2.cpp",
+              "ToolTip": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\hellocpp2.cpp",
+              "RelativeToolTip": "HelloCPP\\hellocpp2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-23T11:29:46.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "hellocpp1.cpp",
+              "DocumentMoniker": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\hellocpp1.cpp",
+              "RelativeDocumentMoniker": "HelloCPP\\hellocpp1.cpp",
+              "ToolTip": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\hellocpp1.cpp",
+              "RelativeToolTip": "HelloCPP\\hellocpp1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-23T11:28:01.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HelloCPP.cpp",
+              "DocumentMoniker": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\HelloCPP.cpp",
+              "RelativeDocumentMoniker": "HelloCPP\\HelloCPP.cpp",
+              "ToolTip": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\HelloCPP\\HelloCPP\\HelloCPP.cpp",
+              "RelativeToolTip": "HelloCPP\\HelloCPP.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-23T11:00:27.547Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

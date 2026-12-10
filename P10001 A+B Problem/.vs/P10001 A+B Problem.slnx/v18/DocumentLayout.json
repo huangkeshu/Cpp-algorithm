@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\P10001 A\u002BB Problem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{382F8C4A-3B3B-4C6C-9148-DAD8A9CFB209}|P10001 A\u002BB Problem\\P10001 A\u002BB Problem.vcxproj|F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\P10001 A\u002BB Problem\\P10001 A\u002BB Problem\\P10001 A\u002BB Problem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{382F8C4A-3B3B-4C6C-9148-DAD8A9CFB209}|P10001 A\u002BB Problem\\P10001 A\u002BB Problem.vcxproj|solutionrelative:P10001 A\u002BB Problem\\P10001 A\u002BB Problem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "P10001 A\u002BB Problem.cpp",
+              "DocumentMoniker": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\P10001 A\u002BB Problem\\P10001 A\u002BB Problem\\P10001 A\u002BB Problem.cpp",
+              "RelativeDocumentMoniker": "P10001 A\u002BB Problem\\P10001 A\u002BB Problem.cpp",
+              "ToolTip": "F:\\\u5B66\u4E60\uFF0C\u771F\u7684\\CPP\\P10001 A\u002BB Problem\\P10001 A\u002BB Problem\\P10001 A\u002BB Problem.cpp",
+              "RelativeToolTip": "P10001 A\u002BB Problem\\P10001 A\u002BB Problem.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-27T12:22:58.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
